@@ -1,0 +1,20 @@
+MuSangAku - how to run
+
+QUICKEST (no install)
+  Unzip this folder and open index.html in Chrome, Edge or Safari.
+  Tap "Add songs" and pick music from your device.
+
+INSTALL AS AN APP ON YOUR COMPUTER (Chrome or Edge)
+  1. Open a terminal inside this folder.
+  2. Run:  python3 -m http.server 8000     (on Windows: python -m http.server 8000)
+  3. Visit http://localhost:8000 and click "Install app"
+     (or the install icon in the address bar).
+
+INSTALL AS AN APP ON YOUR PHONE
+  The files need an https web address. Free option: Netlify Drop
+  (app.netlify.com/drop) - drag this whole folder onto the page and it gives you a link.
+  Open that link on your phone, then:
+    Android (Chrome): tap "Install app", or menu > Install app
+    iPhone (Safari):  Share > Add to Home Screen
+
+Your songs stay on your device. Nothing is uploaded anywhere.
